@@ -1,63 +1,186 @@
 # Facilita Cidadão
 
-Protótipo acadêmico CitizenTech para reduzir a dificuldade de encontrar e acessar serviços públicos. O site organiza orientações em linguagem simples, reúne fontes oficiais e ajuda a pessoa a identificar onde procurar atendimento, o que separar e qual é o próximo passo.
+**Tecnologia para simplificar o acesso aos serviços públicos.**
 
-## Problema e público
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-Pessoas podem ter dificuldade para descobrir o serviço público adequado, especialmente quando têm pouca familiaridade com ferramentas digitais, deficiência, conectividade limitada ou vivem longe do atendimento. O projeto atende cidadãos que precisam de orientação para serviços, direitos, golpes, vestibulares e atendimento local.
+Projeto acadêmico desenvolvido para a Global Solution 2026 da FIAP, com foco em CitizenTech, inclusão digital e acessibilidade aos serviços públicos.
 
-## Solução
+[**Demonstração online**](https://global-solution-2-beta.vercel.app/) | [**Vídeo pitch**](https://youtu.be/SReZGIylUp8)
 
-O Facilita Cidadão oferece busca de serviços e orientações, checklist de documentos, passos para solicitar atendimento, localizador de unidades públicas de saúde nas dez cidades mais populosas do Brasil e diretórios locais de Suzano, Mogi das Cruzes e Poá. O orientador de direitos, ajustes de leitura, alto contraste e leitura em voz alta também estão disponíveis. É um guia independente; não substitui os canais oficiais.
+## Sobre o projeto
 
-## ODS relacionados
+A dificuldade de encontrar informações claras sobre serviços públicos pode limitar o acesso da população a direitos, benefícios e atendimentos essenciais.
 
-- ODS 10 — Redução das desigualdades: tornar orientações e caminhos de acesso mais compreensíveis.
-- ODS 11 — Cidades e comunidades sustentáveis: ajudar moradores a localizar serviços e recursos públicos do território.
-- ODS 3 — Saúde e bem-estar: facilitar a busca por informações e serviços de saúde.
+O Facilita Cidadão propõe uma plataforma que centraliza essas informações, organiza orientações em linguagem simples e auxilia o cidadão a identificar os documentos necessários, os canais oficiais e os locais de atendimento.
 
-## Tecnologias
+## Principais funcionalidades
 
-- HTML semântico, CSS e JavaScript.
-- React com componentes funcionais e hooks na busca de serviços e no orientador de direitos.
-- Dados locais em arrays de objetos, renderizados na página pelo DOM/React.
-- CSS Grid, Flexbox e media queries para adaptar as páginas a telas menores.
-- Python gera o índice local de busca; o site continua funcionando sem backend ou etapa de compilação.
+### Busca de serviços públicos
 
-## Como abrir
+- Pesquisa de serviços por necessidade ou categoria.
+- Catálogo com 33 registros de serviços e orientações.
+- Resultados apresentados em uma interface interativa.
+- Checklist de documentos necessários.
+- Orientações sobre etapas e canais oficiais de atendimento.
 
-1. Extraia a pasta do projeto, se estiver compactada.
-2. Abra `index.html` em um navegador moderno. Não há etapa de instalação ou compilação.
-3. Navegue pelo menu ou use a busca da página inicial. Para os fluxos interativos, mantenha os arquivos `assets/` e `pages/` junto ao `index.html`.
+### Localizador de atendimento
 
-## Funcionalidade principal para demonstrar
+- Consulta de unidades públicas de saúde.
+- Filtros por cidade e categoria de atendimento.
+- Base de estabelecimentos cadastrados no CNES.
+- Cobertura das dez cidades mais populosas do Brasil e diretórios locais.
+- Direcionamento para serviços externos de mapas.
 
-Na página **Serviços**, pesquise uma necessidade ou escolha uma categoria. Abra uma opção, marque itens de referência que já separou e consulte as etapas e o canal oficial. A busca usa 33 registros em `assets/js/dados.js`; o React atualiza os resultados na própria página.
+### Orientador de direitos
 
-Na página **Atendimento**, escolha Saúde e uma cidade para filtrar estabelecimentos públicos com atendimento ambulatorial pelo SUS cadastrados no CNES. O recorte das dez cidades usa o arquivo nacional do Ministério da Saúde atualizado em 14/11/2026 (`assets/js/unidades-brasil.js`). Para outras áreas ou municípios, a página abre resultados de mapa externos; confirme disponibilidade e horário com o órgão responsável.
+- Consulta de informações sobre direitos e benefícios.
+- Orientações organizadas por assunto.
+- Direcionamento para fontes e canais oficiais.
+- Interface interativa desenvolvida com React.
 
-A busca geral procura texto nas páginas do site e também nos catálogos de serviços, direitos, vestibulares e unidades. Se o conteúdo das páginas for alterado, atualize o índice local com `py -3 tools/gerar-indice-site.py`.
+### Prevenção de golpes
 
-## Equipe
+- Informações sobre golpes e fraudes.
+- Orientações preventivas.
+- Recomendações sobre como proceder em situações suspeitas.
 
+### Vestibulares
 
-1. Nome completo: ______________________________  RM: __________
-2. Nome completo: ______________________________  RM: __________
-3. Nome completo: ______________________________  RM: __________
+- Consulta de informações relacionadas a processos seletivos.
+- Organização de orientações educacionais.
+- Direcionamento para canais oficiais das instituições.
 
-## Vídeo pitch
+### Busca global
 
-Link público do vídeo (até 3 minutos): 
+- Pesquisa integrada ao conteúdo das páginas.
+- Consulta aos catálogos de serviços, direitos, vestibulares e unidades.
+- Índice de busca gerado por um script Python.
 
+### Acessibilidade
 
+- Interface responsiva.
+- Alto contraste.
+- Ajustes de leitura.
+- Leitura de conteúdo em voz alta.
+- Estrutura HTML semântica.
+- Orientações em linguagem simples.
 
-## Fontes e atualização
+## Tecnologias utilizadas
 
-As páginas apontam para canais oficiais quando tratam de regras, benefícios e serviços. Regras, editais, telefones e disponibilidade podem mudar; confirme no órgão responsável. O dado de inclusão digital apresentado na página inicial vem do IBGE, PNAD Contínua TIC 2025: [usuários de internet em 2025](https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47408-proporcao-de-usuarios-da-internet-no-pais-ultrapassou-90-da-populacao-de-10-anos-ou-mais-em-2025).
+| Tecnologia | Aplicação |
+| --- | --- |
+| HTML5 | Estrutura semântica das páginas |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Interatividade, filtros e busca |
+| React | Componentes funcionais e gerenciamento de estado |
+| Python | Geração do índice local de busca |
+| CSS Grid e Flexbox | Organização dos elementos da interface |
+| Git e GitHub | Versionamento e colaboração |
+| Vercel | Publicação do site |
 
-## Privacidade
+## Estrutura do projeto
 
-O protótipo não pede cadastro, senha ou CPF. As respostas dos formulários são processadas no navegador e não são enviadas a um servidor pelo site. Links para serviços externos e permissões de localização ficam sujeitos às regras desses serviços.
+```text
+.
+├── assets/
+│   ├── css/
+│   ├── img/
+│   └── js/
+│       └── vendor/
+├── pages/
+│   ├── ajuda.html
+│   ├── atendimento.html
+│   ├── direitos.html
+│   ├── equipe.html
+│   ├── Golpes.html
+│   ├── guias.html
+│   ├── impacto.html
+│   ├── solucao.html
+│   └── Vestibulares.html
+├── tools/
+│   └── gerar-indice-site.py
+├── index.html
+└── README.md
+```
 
+O projeto utiliza uma estrutura de páginas independentes, com estilos, scripts e dados organizados em arquivos próprios.
 
+As bibliotecas React e React DOM estão incluídas localmente, permitindo a execução sem instalação de dependências ou etapa de compilação.
 
+## Executar localmente
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/B-rya-n/Global-Solution-2.git
+cd Global-Solution-2
+```
+
+Abra o arquivo `index.html` em um navegador moderno.
+
+Também é possível utilizar a extensão Live Server do Visual Studio Code para executar o projeto por meio de um servidor local.
+
+Não é necessário instalar dependências ou realizar uma etapa de build.
+
+### Atualizar o índice de busca
+
+Caso o conteúdo das páginas seja alterado, o índice local pode ser atualizado com o seguinte comando:
+
+```bash
+python tools/gerar-indice-site.py
+```
+
+No Windows, também é possível utilizar:
+
+```powershell
+py -3 tools/gerar-indice-site.py
+```
+
+O Python é necessário apenas para regenerar o índice de busca, não para executar o site.
+
+## Objetivos de Desenvolvimento Sustentável
+
+| ODS | Relação com o projeto |
+| --- | --- |
+| ODS 3 — Saúde e bem-estar | Facilitar a localização de serviços públicos de saúde |
+| ODS 10 — Redução das desigualdades | Promover o acesso à informação e aos direitos |
+| ODS 11 — Cidades e comunidades sustentáveis | Aproximar os cidadãos dos serviços públicos disponíveis |
+
+## Fontes e referências
+
+A plataforma utiliza informações e orientações provenientes de fontes oficiais, incluindo:
+
+- [Portal Gov.br](https://www.gov.br/)
+- [Ministério da Saúde](https://www.gov.br/saude/)
+- [Cadastro Nacional de Estabelecimentos de Saúde — CNES](https://cnes.datasus.gov.br/)
+- [Instituto Brasileiro de Geografia e Estatística — IBGE](https://www.ibge.gov.br/)
+- [PNAD Contínua TIC 2025 — Inclusão digital](https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47408-proporcao-de-usuarios-da-internet-no-pais-ultrapassou-90-da-populacao-de-10-anos-ou-mais-em-2025)
+
+A base nacional de unidades de atendimento utiliza dados do Ministério da Saúde atualizados em 14/11/2026.
+
+## Privacidade e limitações
+
+- O site não exige cadastro, senha ou CPF.
+- As respostas dos formulários são processadas no navegador.
+- Não há backend ou banco de dados remoto.
+- Links externos e permissões de localização estão sujeitos às regras dos respectivos serviços.
+- Informações sobre benefícios, horários, editais e disponibilidade de atendimento podem sofrer alterações.
+- A plataforma não substitui os canais oficiais de atendimento.
+
+O Facilita Cidadão é um projeto acadêmico independente, sem vínculo institucional com órgãos governamentais.
+
+## Equipe de desenvolvimento
+
+- Renato Bryan Severiano Reis Oliveira
+- Abner Vinicius Ferreira Botura
+- [Vinicius Martins Dalpissol](https://github.com/VinasDpz)
+
+---
+
+Projeto acadêmico — Engenharia de Software | FIAP | Global Solution 2026
